@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="images/banner.svg" alt="banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MySQL-0b1030?style=for-the-badge&logo=mysql&logoColor=00f0ff" />
+  <img src="https://img.shields.io/badge/Joins_%26_Subqueries-0b1030?style=for-the-badge&logo=mysql&logoColor=7b61ff" />
+  <img src="https://img.shields.io/badge/Analytics-0b1030?style=for-the-badge&logo=databricks&logoColor=ff2bd6" />
+</p>
+
 # SQL for Data Analysis: MySQL
 
 Two MySQL projects. The first filters and sorts a real-world film-rental database. The second designs a relational sales database from scratch and answers business questions with **joins, aggregation, `HAVING` and subqueries**.
