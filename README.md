@@ -9,6 +9,8 @@ Two MySQL projects. The first filters and sorts a real-world film-rental databas
 | [Module 8: Maven Movies exploration](module-8-maven-movies/module-8-sql-assignment.sql) | `mavenmovies` (a 19-table DVD-rental database) | `SHOW TABLES`, `SELECT`, `WHERE`, `BETWEEN`, `AND`, `ORDER BY` |
 | [Module 9: Sales database analysis](module-9-sales-database/module-9-advanced-sql-assignment.sql) | `Module09_SQL` (designed and built by me) | `CREATE TABLE`, primary and foreign keys, `INNER JOIN`, `LEFT JOIN`, `GROUP BY`, `HAVING`, nested subqueries |
 
+> 📌 See also my larger university project: **[RFL Group Database](https://github.com/Mahi2399/rfl-group-database-sql)**, a 20-table manufacturing database with 10 business-analysis queries.
+
 ---
 
 ## Module 9: Sales database analysis
